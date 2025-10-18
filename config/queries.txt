@@ -1,0 +1,23 @@
+# Facebook Business Search Queries
+# One query per line. Use Google search syntax with site:facebook.com
+# Examples:
+
+# Restaurant queries
+site:facebook.com "restaurant" "Los Angeles" "Call Now"
+site:facebook.com "pizza" "New York" "Order Online"
+
+# Service businesses
+site:facebook.com "plumber" "Chicago" "24/7"
+site:facebook.com "electrician" "Houston" "Licensed"
+
+# Retail stores
+site:facebook.com "coffee shop" "Seattle" "Open Now"
+site:facebook.com "bakery" "San Francisco" "Local"
+
+# Professional services
+site:facebook.com "dentist" "Miami" "Book Appointment"
+site:facebook.com "lawyer" "Boston" "Free Consultation"
+
+# Beauty & Wellness
+site:facebook.com "hair salon" "Austin" "Walk-ins Welcome"
+site:facebook.com "fitness center" "Denver" "Join Now"

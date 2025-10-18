@@ -1,0 +1,25 @@
+# Core dependencies for Facebook Business Info Scraper
+# Web automation and scraping
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+beautifulsoup4>=4.12.0
+
+# Data manipulation and export
+pandas>=2.1.0
+openpyxl>=3.1.0
+
+# Environment and configuration
+python-dotenv>=1.0.0
+
+# Anti-detection and utilities
+fake-useragent>=1.4.0
+
+# Progress bars and CLI
+tqdm>=4.66.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Optional: for enhanced phone number validation
+phonenumbers>=8.13.0
