@@ -465,13 +465,7 @@ class FacebookScraper:
             if 'm.facebook.com' in current_url or 'www.facebook.com' in current_url:
                 logger.info(f"Detected redirect to {current_url}, forcing web.facebook.com...")
                 
-                # Delete all cookies to clear mobile preference
-                try:
-                    self.driver.delete_all_cookies()
-                    logger.info("Cleared cookies to remove mobile preference")
-                except Exception as e:
-                    logger.debug(f"Could not clear cookies: {e}")
-                
+              
                 # Navigate again to web.facebook.com
                 self.driver.get("https://web.facebook.com/")
                 self.delay_manager.medium_delay(reason="Forced web.facebook.com load")
